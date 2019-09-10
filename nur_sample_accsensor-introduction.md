@@ -31,4 +31,4 @@ Different values can be used for *Lo/Hi* in order to debounce the data (if you u
 
 # Apply Time filter for debouncing
 
-The *Time* filter can also be used for debouncing. The unit of the time filter is ms, so by enabling the Time filter and adding 1000 as *Hi/Lo* values, the sensor reading has to be stable (under/over the Range filter limits) for 1 second before the *State* changes.
+The *Time* filter can also be used for debouncing. The unit of the time filter is ms, so by enabling the Time filter and adding 1000 as *Hi/Lo* values (and pressing **Edit**), the sensor reading has to be stable (under/over the Range filter limits) for 1 second before the *State* changes.
