@@ -18,4 +18,12 @@ In the *Configuration* box (while still having **UltrasonicMaxSonar** selected),
 
 ![image](https://user-images.githubusercontent.com/49953/64611468-365e6d00-d3da-11e9-9455-36b8b71cf7a4.png)
 
+# Apply GPIO filter
+
+To use the range sensor as a proximity sensor, change *Mode* to **Gpio + Stream value** and press edit. In addition, enable the Range filter by checking the Range *Enabled* checkbox, add *Lo/Hi* values and press the Filter's *Edit* button. Now the *State* in the *Sensor Values* table will work as a proximity sensor in the following way:
+
+* if the sensor measures less than *Lo* then *State* will change to 1
+* if the sensor measures more than *Hi* then *State* will change to 0
+
+![image](https://user-images.githubusercontent.com/49953/64611549-5c840d00-d3da-11e9-96b4-933fde4942c0.png)
 
